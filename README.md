@@ -17,7 +17,7 @@ Uso agentes de IA para planificar, escribir y revisar, pero el criterio lo pongo
 ## Con qué trabajo
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts,js,react,vite,tailwind,nodejs,supabase,py,flask,mysql,flutter,dart,git,github,vscode&perline=8&theme=dark">
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts%2Cjs%2Creact%2Cvite%2Ctailwind%2Cnodejs%2Csupabase%2Cpy%2Cflask%2Cmysql%2Cflutter%2Cdart%2Cgit%2Cgithub%2Cvscode&perline=8&theme=dark">
   <img src="https://skillicons.dev/icons?i=ts,js,react,vite,tailwind,nodejs,supabase,py,flask,mysql,flutter,dart,git,github,vscode&perline=8&theme=light" alt="TypeScript, JavaScript, React, Vite, Tailwind, Node.js, Supabase, Python, Flask, MySQL, Flutter, Dart, Git, GitHub, VS Code">
 </picture>
 
