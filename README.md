@@ -8,6 +8,8 @@
 <p align="center">
   <a href="mailto:mateogomez3521@gmail.com"><img src="https://img.shields.io/badge/Mail-mateogomez3521%40gmail.com-b49cff?style=for-the-badge&logo=gmail&logoColor=white&labelColor=16132a" alt="Mail: mateogomez3521@gmail.com"></a>
   <a href="https://www.linkedin.com/in/mateogomez-dev"><img src="https://img.shields.io/badge/LinkedIn-mateogomez--dev-b49cff?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=16132a" alt="LinkedIn: mateogomez-dev"></a>
+  <a href="https://wa.me/5492617569514"><img src="https://img.shields.io/badge/WhatsApp-%2B54%20261%20756--9514-b49cff?style=for-the-badge&logo=whatsapp&logoColor=white&labelColor=16132a" alt="WhatsApp: +54 261 756-9514"></a>
+  <img src="https://img.shields.io/badge/Discord-medicenhutchy-b49cff?style=for-the-badge&logo=discord&logoColor=white&labelColor=16132a" alt="Discord: medicenhutchy">
 </p>
 
 ## Cómo trabajo
