@@ -25,6 +25,7 @@ def css_texto(t):
 .rol{{font-size:33px;font-weight:600;fill:{t['accent']};letter-spacing:-.4px}}
 .bajada{{font-size:21px;font-weight:400;fill:{t['muted']}}}
 .estado{{font-size:18px;font-weight:500;fill:{t['ink']}}}
+.estudio{{font-size:16px;font-weight:500;fill:{t['muted']}}}
 .vivo{{fill:{t['ok']}}}
 .halo{{fill:{t['ok']};transform-box:fill-box;transform-origin:center;animation:halo 2.4s ease-out infinite}}
 @keyframes halo{{0%{{transform:scale(1);opacity:.6}}100%{{transform:scale(2.8);opacity:0}}}}"""
@@ -35,7 +36,8 @@ TEXTO = """<text x="72" y="172" class="nombre">Mateo Gómez</text>
 <text x="74" y="282" class="bajada">Hago apps web y móviles de punta a punta,</text>
 <text x="74" y="312" class="bajada">y los agentes de IA que me ayudan a construirlas.</text>
 <circle cx="83" cy="362" r="6" class="halo"/><circle cx="83" cy="362" r="6" class="vivo"/>
-<text x="100" y="368" class="estado">Ahora: armando AllForOne</text>"""
+<text x="100" y="368" class="estado">Ahora: armando AllForOne</text>
+<text x="74" y="398" class="estudio">Estudiante de 3.er año · Tecnicatura en Desarrollo de Software</text>"""
 
 
 # A ── Constelación con monograma: el mismo esquema, con «MG» al centro
