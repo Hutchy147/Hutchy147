@@ -30,6 +30,24 @@ Uso agentes de IA para planificar, escribir y revisar, pero el criterio lo pongo
   </picture>
 </a>
 
+## Más proyectos
+
+<a href="https://github.com/Hutchy147/asisTO"><img src="https://raw.githubusercontent.com/Hutchy147/asisTO/master/docs/banner.svg" width="100%" alt="AsisTO: seguimiento terapéutico para terapia ocupacional"></a>
+<br><br>
+
+<a href="https://github.com/Hutchy147/como-llego-"><img src="https://raw.githubusercontent.com/Hutchy147/como-llego-/main/docs/banner.svg" width="100%" alt="¿Cómo llego?: todas las paradas, en el orden más rápido. Flutter + OSRM"></a>
+<br><br>
+
+<a href="https://github.com/Hutchy147/repo-ventas"><img src="https://raw.githubusercontent.com/Hutchy147/repo-ventas/Master/docs/banner.svg" width="100%" alt="repo-ventas: el mostrador de un comercio, hecho API"></a>
+<br><br>
+
+<a href="https://github.com/Hutchy147/franco_invader"><img src="https://raw.githubusercontent.com/Hutchy147/franco_invader/main/docs/banner.svg" width="100%" alt="Franco Invader: shooter arcade hecho a mano en Python, se juega en el navegador"></a>
+<br><br>
+
+<a href="https://github.com/Hutchy147/metin2-auto"><img src="https://raw.githubusercontent.com/Hutchy147/metin2-auto/main/docs/banner.svg" width="100%" alt="metin2-auto: un centinela que mira la pantalla mientras farmeás"></a>
+
+<p align="center"><a href="https://hutchy147.github.io/portafolio/">Todos mis proyectos, en el portafolio →</a></p>
+
 ## Actividad
 
 <picture>
