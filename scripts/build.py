@@ -217,7 +217,8 @@ def allforone(t):
 
 if __name__ == "__main__":
     ASSETS.mkdir(exist_ok=True)
-    for nombre, fn in [("hero", hero), ("flujo", flujo), ("allforone", allforone)]:
+    from variantes import c_checklist  # portada elegida: la C
+    for nombre, fn in [("hero", c_checklist), ("flujo", flujo), ("allforone", allforone)]:
         for tema, t in TEMAS.items():
             p = ASSETS / f"{nombre}-{tema}.svg"
             p.write_text(fn(t), encoding="utf-8")
