@@ -36,3 +36,7 @@ Uso agentes de IA para planificar, escribir y revisar, pero el criterio lo pongo
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Hutchy147/Hutchy147/output/snake-dark.svg">
   <img src="https://raw.githubusercontent.com/Hutchy147/Hutchy147/output/snake-light.svg" width="100%" alt="Mis contribuciones del último año">
 </picture>
+
+## Contacto
+
+<a href="https://www.linkedin.com/in/mateogomez-dev"><img src="https://img.shields.io/badge/LinkedIn-mateogomez--dev-b49cff?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=16132a" alt="LinkedIn: mateogomez-dev"></a>
