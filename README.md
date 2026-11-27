@@ -29,3 +29,10 @@ Uso agentes de IA para planificar, escribir y revisar, pero el criterio lo pongo
     <img src="assets/allforone-light.svg" width="100%" alt="AllForOne: los repos que los reels te piden «comentá X», gratis, verificados y listos para instalar.">
   </picture>
 </a>
+
+## Actividad
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Hutchy147/Hutchy147/output/snake-dark.svg">
+  <img src="https://raw.githubusercontent.com/Hutchy147/Hutchy147/output/snake-light.svg" width="100%" alt="Mis contribuciones del último año">
+</picture>
